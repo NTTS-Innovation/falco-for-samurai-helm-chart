@@ -2,6 +2,24 @@ apiVersion: v1
 entries:
   falco-for-samurai-mdr:
   - apiVersion: v2
+    appVersion: 0.45.2
+    created: "2026-12-11T14:32:36.811214894Z"
+    dependencies:
+    - name: falco
+      repository: https://falcosecurity.github.io/charts/
+      version: 9.2.2
+    description: Falco with a Samurai MDR collector
+    digest: 8fa0f30a9fe7f1d7e774641fd241782af446fa23b6e778bdb13b537ec8e97cf3
+    home: https://security.ntt/
+    keywords:
+    - monitoring
+    - security
+    - alerting
+    name: falco-for-samurai-mdr
+    urls:
+    - https://github.com/NTTS-Innovation/falco-for-samurai-helm-chart/releases/download/falco-for-samurai-mdr-1.6.0/falco-for-samurai-mdr-1.6.0.tgz
+    version: 1.6.0
+  - apiVersion: v2
     appVersion: 0.45.0
     created: "2026-10-08T12:03:59.670066412Z"
     dependencies:
@@ -109,4 +127,4 @@ entries:
     urls:
     - https://github.com/NTTS-Innovation/falco-for-samurai-helm-chart/releases/download/falco-for-samurai-mdr-1.0.0/falco-for-samurai-mdr-1.0.0.tgz
     version: 1.0.0
-generated: "2026-10-08T12:03:59.670087884Z"
+generated: "2026-12-11T14:32:36.81122556Z"
