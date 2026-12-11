@@ -3,6 +3,10 @@
 This file documents all notable changes to Falco for Samurai Helm Chart. The release
 numbering uses [semantic versioning](http://semver.org).
 
+## v1.6.0
+
+ * Update to use upstream chart v9.2.2
+
 ## v1.5.0
 
  * Update to use upstream chart v9.2.0
